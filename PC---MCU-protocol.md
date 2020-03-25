@@ -24,4 +24,16 @@ PC->Micro    |"CONFIG:"  | Configuración de la placa controladora
 Micro->PC    |"CONFIG:"  | Respuesta del controlador a un mensaje de configuración
 PC->Micro    |"CMD: "    | Comando enviado por usuario al respirador
 
-
+ALERTAS
+======================================================================
+01 Gas failure
+02 Electricity failure
+03 Machine switched off
+04 Inspiration pressure exceeded
+05 Inspiration pressure not achieved
+06 PEEP pressure not achieved
+07 Tidal volume not achieved
+08 Tidal volume exceeded
+09 Resistance: peak pressure - plateau pressure > 2cmH2O
+10 Compliance
+11 Volume Leakage
