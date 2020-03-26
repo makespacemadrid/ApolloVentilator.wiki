@@ -8,3 +8,16 @@ Required parameters
 - % de O2 (FIO2)
 - PEEP: 5-20 mL, increments of 5.
 - Ventilator Mode: PRVC, PCV
+
+Alerts
+- Gas failure
+- Electricity failure
+- Machine switched off
+- Inspiration pressure exceeded
+- Inspiration pressure not achieved
+- PEEP pressure not achieved
+- Tidal volume not achieved
+- Tidal volume exceeded
+- Resistance: peak pressure - plateau pressure > 2cmH2O
+- Compliance
+- Volume Leakage
