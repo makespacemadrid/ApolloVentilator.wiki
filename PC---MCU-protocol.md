@@ -25,6 +25,8 @@ Micro->PC    |"CONFIG:"  | Respuesta del controlador a un mensaje de configuraci
 PC->Micro    |"CMD: "    | Comando enviado por usuario al respirador
 
 
+
+
 ALERT CODE | DESCRIPTION
 -----------|-----------------------------------
 01 | Gas failure
