@@ -26,7 +26,7 @@ PC->Micro    |"CMD: "    | Comando enviado por usuario al respirador
 
 
 ALERT CODE | DESCRIPTION
-======================================================================
+-----------|-----------------------------------
 01 | Gas failure
 02 | Electricity failure
 03 | Machine switched off
