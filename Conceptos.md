@@ -1,5 +1,57 @@
-[toc]
+### [Magnitudes físicas y equivalencias](#mag)
+### [Variables de respiradores](#var)
+1.  [Frecuencia respiratoria (FR)](#var1)
+2. [Peso ideal (Pi)](#var2)
+3. [Volumen corriente o tidal (VC o Vt)](#var3)
+4. [Volumen por minuto o volumen identidad (VI)](#var4)
+5. [Fracción inspirada de O2 (FiO2)](#var5)
+6. [SpO2](#var6)
+7. [Presión Pico (PIP)](#var7)
+8. [Presión Plateau (Pl)](#var8)
+9. [Tiempo de respiración](#var9)
+10. [Relación Inspiración:Espiración (I:E)](#var10)
+11. [Presión positiva al final de la expiración (PEEP)](#var11)
+12. [Trigger](#var12)
+13. [Presión de soporte (ASV)](#var13)
 
+#### TODO Conceptos pendientes de desarrollo
+
+**Mediciones**
+
+14. [De volumen máx. (en caso de control por presión)](#var14)
+15. [De presión máx. (en caso de control por volumen)](#var15)
+16. [Concentración de O2 inspirado](#var16)
+17. [Concentración de CO2 espirado](#var17)
+18. [Volumen de entrada y salida (caso de fugas)](#var18)
+19. [Pico de presión](#var19)
+20. [Presión meseta / plató](#var20)
+21. [PEEP (durante tiempo de pausa entre espiración y siguiente inspiración)](#var21)
+
+**Alertas**
+
+22. [Por subida / bajada de presión (alarma parametrizada)](#var22)
+23. [Por subida / bajada de volumen (alarma parametrizada)](#var23)
+24. [Por distensibilidad (compliance)](#var24)
+25. [Por diferencia significativa de volumen](#var25)
+26. [Por concentración excesiva de O2](#var26)
+27. [Por concentración excesiva de CO2](#var27)
+
+**Peligros / Alarmas críticas**
+
+28. [Liberación de CO2](#var28)
+29. [Subida de presión](#var29)
+30. [Bajada de presió](#var30)
+31. [Flujo irregular (botella de oxígeno)](#var31)
+32. [Distensión abdominal en ventilación no invasiva (no aplica a intubaciones y traqueotomías](#var32)
+
+#### [ Referencias](#fuentes)
+#### [ Hilos del foro relacionados](#foro)
+
+
+
+***
+
+<a name="mag"></a>
 ## Magnitudes físicas y equivalencias
 
 Equivalencias de magnitudes físicas para cálculos
@@ -17,10 +69,12 @@ Columna de Mercurio
 - 1 cmHg = 10 mm Hg
 - 1 cmHg = 13,595 cmH20
 
+<a name="var"></a>
 ## Variables de respiradores
 
 *Se incluyen aquí los conceptos, valores, recomendaciones y cálculos de las variables más importantes.* 
 
+<a name="var1"></a>
 #### 1. Frecuencia respiratoria (FR) [Respiraciones / minuto]
 
 Es el número de respiraciones por minuto
@@ -37,7 +91,7 @@ Observaciones:
 Peligro 
 
 ¿Cómo se controla / mide?  Por selección manual en la máquina
-
+<a name="var2"></a>
 #### 2. Peso ideal (Pi) [kg]
 
 __:heavy_exclamation_mark: Pi = IMC * Altura^2__
@@ -53,7 +107,7 @@ Se puede obtener de las tablas para el cálculo del IMC conociendo la altura y s
 ![image-20200328125814561](/home/adminmp/.config/Typora/typora-user-images/image-20200328125814561.png)
 
 
-
+<a name="var3"></a>
 #### 3. Volumen corriente o tidal (VC o Vt) [ml] 
 
 El **volumen corriente** o **tidal** (Vt) es el volumen de aire que circula entre una inspiración y espiración normal sin realizar un esfuerzo adicional. Es decir el volumen que entra al pulmón en cada respiración completa.
@@ -84,7 +138,7 @@ Cómo se controla / mide - Selección manual en la máquina
 - [Calculadora](https://www.rccc.eu/protocolos/VM-SDRA.html?Sex=1&Ht=174#&ui-state=dialog)
 
 ![calculadora](/home/adminmp/.config/Typora/typora-user-images/image-20200328130652796.png)
-
+<a name="var4"></a>
 #### 4. Volumen por minuto o volumen identidad (VI) [l/min]
 
 Es el volumen de aire aportado al paciente en 1 minuto
@@ -98,7 +152,7 @@ Ejemplo VI =  425 [ml]*15 [resp/min] = 6375 ml = 6,37 ]litros]
 >:question: __¿¿Cómo se controla / mide??? - Controlando VC y FR__
 
 
-
+<a name="var5"></a>
 #### 5. Fracción inspirada de O2 (FiO2) [%]
 
 Es la proporción de O2 suministrado en el volumen de aire insuflado.Se usa para mantener una buena SpO2 de oxígeno.
@@ -112,11 +166,11 @@ Rango 21% a 100%
 > :question: ¿¿ Cómo se controla / mide???
 >
 > ​			Regulando la entrada de oxígeno en la mezcla con un manómetro.
-
+<a name="var6"></a>
 #### 6. (SpO2) [%]** 
 
 - [ ] TODO: Desarrollar este apartado
-
+<a name="var7"></a>
 #### 7. Presión Pico (PIP) [mmHg]
 
 Presión pico máxima que se alcanzada por el equipo para suministrar aire  en la vía aérea del paciente
@@ -132,7 +186,7 @@ También tendremos en cuenta que con el volumen programado idealmente no se sobr
 > :question: Cómo se controla / mide???
 >
 >  - [ ] __TODO__: Responder
-
+<a name="var8"></a>
 #### 8. Presión Plateau (Pl) [mmHg]
 
 **PI o Presión Plateau**, es la presión que queda en la vía aérea del paciente al final de la inspiración medida tras un tiempo de pausa.
@@ -146,7 +200,7 @@ Pl Disminuye al aumentar FR o disminuir VI.
 >  - [ ] __TODO__: Responder
 
 ![image-20200328131407186](/home/adminmp/.config/Typora/typora-user-images/image-20200328131407186.png)
-
+<a name="var9"></a>
 #### 9. Tiempo de respiración
 
 Tiempo que lleva una respiración completa
@@ -166,7 +220,7 @@ Tiempo de respiración = Ti + Te
 
 
  
-
+<a name="var10"></a>
 #### 10. Relación Inspiración:Espiración  (I:E) [1:2]
 
 En condiciones normales, la espiración dura el doble que la inspiración (1:2) pero esta relación puede ser modificada o invertida, según las necesidades del paciente. 
@@ -181,6 +235,7 @@ Tiempo de respiración = T.inspiración + T. espiración
 >
 > ​		 Seleccionando los tiempo manualmente.
 
+<a name="var11"></a>
 ####  11. Presión positiva al final de la expiración (PEEP) [mmHg]
 
 Es la presión positiva al final de la expiración para asegurar que siempre quede aire dentro del pulmón después de la expiración. 
@@ -191,6 +246,7 @@ Rango: 50 a 100 mmHg
 >
 >	- [ ] __TODO__: Responder
 
+<a name="var12"></a>
 ####  12. Trigger: 
 
 Actúa como un “disparo” de aire desde el ventilador hacia el paciente, cuando este, intenta iniciar una inspiración. 
@@ -203,8 +259,8 @@ Recomendación
 
 - Comenzar con -2 a -3 mmHg de presión negativa
 
-  
-
+ 
+<a name="var13"></a>
 #### 13. Presión de soporte (ASV) [mmHg]: 
 
 Este parámetro proporciona ayuda al paciente durante la inspiración para que esta sea más profunda y garantice una adecuada oxigenación.
@@ -223,56 +279,57 @@ De esta manera el paciente realiza una respiración espontánea, pero tendría u
 
 ### Mediciones:
 
+<a name="var14"></a>
 #### 14. De volumen máx. (en caso de control por presión)
-
+<a name="var15"></a>
 ####  15. De presión máx. (en caso de control por volumen)
-
+<a name="var16"></a>
 ####  16. Concentración de O2 inspirado
-
+<a name="var17"></a>
 ####  17. Concentración de CO2 espirado 
-
+<a name="var18"></a>
 ####  18. Volumen de entrada y salida (caso de fugas)
-
+<a name="var19"></a>
 ####  19. Pico de presión
-
+<a name="var20"></a>
 ####  20. Presión meseta / plató
-
+<a name="var21"></a>
 #### 21. PEEP (durante tiempo de pausa entre espiración y siguiente inspiración)
 
 ### Alertas:
-
+<a name="var22"></a>
 ####  22. Por subida / bajada de presión (alarma parametrizada).
-
+<a name="var23"></a>
 #### 23. Por subida / bajada de volumen (alarma parametrizada).
-
+<a name="var24"></a>
 ####  24. Por distensibilidad (compliance).
-
+<a name="var25"></a>
 #### 25. Por diferencia significativa de volumen.
-
+<a name="var26"></a>
 ####  26. Por concentración excesiva de O2.
-
+<a name="var27"></a>
 #### 27. Por concentración excesiva de CO2.
 
 
-
 ### Peligros / Alarmas críticas 
-
+<a name="var29"></a>
 ####  29. Liberación de CO2
 
 ​	Existe peligro de acumulación con el paso del tiempo por mala ventilación. ¿Cómo se mide o controla?
 
+<a name="var30"></a>
 ####  30. Subida de presión
 
 ​	Obstrucción 	(mucosa generada por el paciente) - Activa un trigger
-
+<a name="var31"></a>
 ####  31. Bajada de presió
 
 ​	Por desentubado accidental del paciente al moverse - Activa un trigger
-
+<a name="var32"></a>
 #### 32. Flujo irregular (botella de oxígeno)
 
 ​	Requiere regulador manual externo para corregir fluctuaciones de la botella.
-
+<a name="var33"></a>
 #### 33. Distensión abdominal en ventilación no invasiva (no aplica a intubaciones y traqueotomías
 
 
@@ -282,10 +339,8 @@ De esta manera el paciente realiza una respiración espontánea, pero tendría u
 
 
 
-## Sobre el Coronavirus y sus consecuencias
 
-- [SRAS](https://www.cdc.gov/sars/about/fs-sars-sp.html)
-
+<a name="fuentes"></a>
 # Fuentes
 
 - [Modelo 	Jackson Rees - En desuso](https://www.youtube.com/watch?v=3RoxwPFaju8&feature=emb_logo)
@@ -322,8 +377,10 @@ De esta manera el paciente realiza una respiración espontánea, pero tendría u
 
 - - [Video 2 de 5 Mechanical Ventilation Explained Clearly by MedCram.com ](https://docs.google.com/document/d/1SJ5mTFBsmFp_bUrmWVpQnVFw484PndMWEUYAWpFIIJ4/edit#) 			
 
+- Sobre el Coronavirus y sus consecuencias (SRAS)
+(https://www.cdc.gov/sars/about/fs-sars-sp.html)
 
-
+<a name="foro"></a>
 ### FORO
 
 #### Enlaces del médico que lo desarrolla - Pancho Cañizo
