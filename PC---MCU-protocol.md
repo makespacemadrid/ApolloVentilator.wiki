@@ -11,6 +11,7 @@ Los tipos de mensajes y sus prefijos son:
 * "DEBUG: " Mensaje de debug, identifica un traza o mensaje de debug enviado desde la placa de control. En principio no hay que hacer nada con ellos, en todo caso mandarlos al log de la aplicación.
 * "ALERT: " Mensaje de alerta. El texto tras el prefijo indica la alerta que se ha producido, cuando la gestión de alertas esté más definida se pueden especificar parámetros concretos (nivel de alerta, alerta producida por un fallo de hardware, etc...)
 * "CONFIG: " Mensaje de configuración enviado desde el ordenador hacia la placa de control para cambiar la configuración. Falta definir los campos que se deben enviar. La placa de control contestará con otro mensaje con el mismo prefijo CONFIG y los datos de configuración establecidos.
+* "GETCONFIG: " Mensaje de petición de configuración enviado desde el ordenador hacia la placa de control para recibir la configuración actual de la máquina.
 * "CMD: " Mensaje de comando, el usuario manda realizar una acción al respirador como parar, realizar test, ....
 
 
@@ -22,6 +23,7 @@ Micro->PC    |"DEBUG: "  | Texto con la traza
 Micro->PC    |"ALERT: "  | Texto o parámetros de la Alarma
 PC->Micro    |"CONFIG:"  | Configuración de la placa controladora
 Micro->PC    |"CONFIG:"  | Respuesta del controlador a un mensaje de configuración
+PC->Micro    |"GETCONFIG:"  | Petición configuración de la placa controladora
 PC->Micro    |"CMD: "    | Comando enviado por usuario al respirador
 
 
@@ -40,3 +42,13 @@ ALERT CODE | DESCRIPTION
 09 | Resistance: peak pressure - plateau pressure > 2cmH2O
 10 | Compliance
 11 | Volume Leakage
+
+CONFIG POSITION | ABREV | METRIC | DESCRIPTION
+-----------|------------|---------|--------------
+0 | RPM | rpm | Respirations by minute
+1 | TidalVol | ml | Tidal Volume
+2 | PctInsp | percentaje | Percentaje of time in inspiration
+3 | Peep | | PEEP Pression
+4 | Gen | 0(man) 1(woman) | Patient Genre
+5 | Weight | kg | Patient weight
+6 | Height | cm | Patient Height
