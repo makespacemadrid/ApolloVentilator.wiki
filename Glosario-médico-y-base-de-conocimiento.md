@@ -122,7 +122,7 @@ Cálculo
   - Coef 	- 8  [ml/kg] - ¿durante las 3 primeras horas de conexión??
   - Coef 	= 6  [ml/kg] el resto del tiempo
 
-- Rangos de coef - 6 a 8 ml/kg
+- Rangos de coef - 4 a 8 ml/kg
 
 - Rangos VC resultante: de 300 ml a 800 ml dependiendo del peso ideal
 
@@ -144,7 +144,6 @@ Cómo se controla / mide - Selección manual en la máquina
 Es el volumen de aire aportado al paciente en 1 minuto
 
 Ejemplo VI =  425 [ml]*15 [resp/min] = 6375 ml = 6,37 ]litros]
-
  
 
 > Cálculo:  :heavy_exclamation_mark: __VI [l/min]= vc [ml]* FR [respiraciones/min]__
