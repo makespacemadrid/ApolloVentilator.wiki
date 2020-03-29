@@ -292,6 +292,8 @@ De esta manera el paciente realiza una respiración espontánea, pero tendría u
 ####  19. Pico de presión
 <a name="var20"></a>
 ####  20. Presión meseta / plató
+< 30 e idealmente < 28 cmH20. Es importante proteger al alveolo pulmonar de la sobredistensión, ya que esto agravaría el problema respiratorio. 
+
 <a name="var21"></a>
 #### 21. PEEP (durante tiempo de pausa entre espiración y siguiente inspiración)
 
