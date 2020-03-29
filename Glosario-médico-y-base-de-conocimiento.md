@@ -170,17 +170,10 @@ Rango 21% a 100%
 
 - [ ] TODO: Desarrollar este apartado
 <a name="var7"></a>
-#### 7. Presión Pico (PIP) [mmHg]
+#### 7. Presión Pico (PIP) [cm de H2O]
 
-Presión pico máxima que se alcanzada por el equipo para suministrar aire  en la vía aérea del paciente
-
-Recomendaciones
-
-- Aumentar  si hay aumento de resistencia respiratoria. pero no sobrepasar los ____
-
-  > :question: ¿45 mmHg para evitar barotraumas.?
-
-También tendremos en cuenta que con el volumen programado idealmente no se sobrepase los 35 cm de presión inspiratoria pico (PIP), nivel de seguridad para evitar posibles complicaciones como barotrauma o volutrauma.
+Presión pico máxima que se alcanzada por el equipo para suministrar aire  en la vía aérea del paciente.
+Rango: 40 - 50 cm de H2O
 
 > :question: Cómo se controla / mide???
 >
@@ -239,7 +232,7 @@ Tiempo de respiración = T.inspiración + T. espiración
 
 Es la presión positiva al final de la expiración para asegurar que siempre quede aire dentro del pulmón después de la expiración. 
 
-Rango: 0 a 18 cm H2O
+Rango: 0 a 18 cmH2O
 
 >:question: ¿Cómo se controla / mide???
 >
@@ -292,6 +285,8 @@ De esta manera el paciente realiza una respiración espontánea, pero tendría u
 ####  19. Pico de presión
 <a name="var20"></a>
 ####  20. Presión meseta / plató
+Presión del sistema al final de la inspiración. Es la presión que soportan los alveolos y es la que determina el daño alveolar si la sobrepasamos. No se puede limitar, pero se puede medir. Depende de elasticidad del pulmón (compliancia pulmonar).
+
 < 30 e idealmente < 28 cmH20. Es importante proteger al alveolo pulmonar de la sobredistensión, ya que esto agravaría el problema respiratorio. 
 
 <a name="var21"></a>
