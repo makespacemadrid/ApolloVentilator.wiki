@@ -20,12 +20,12 @@
 
 **Honeywell** **HSCMRRD001PDSA5**
 
-> Salida digital SPI 
-> Presión de trabajo +- 1 psi
-> Tipo: Diferencial
-> Precisión 0,25%
-> Montaje: SMD
-> Alimentación a 5V
+>*  Salida digital SPI 
+>* Presión de trabajo +- 1 psi
+>* Tipo: Diferencial
+>* Precisión 0,25%
+>* Montaje: SMD
+>* Alimentación a 5V
 
 
 **2 x Sensor de flujo de masa**
@@ -34,12 +34,12 @@ Después de dar muchas vueltas creo que lo mejor es quedarnos con uno que recomi
 
 ​	**Honeywell AWM720P1**
 
->> Salida analógica no lineal, hay una tabla de equivalencias flujo/tensión.
->> Indicado para aplicaciones médica como respiradores.
->> Tensión de alimentación de 8v a 15v. Se puede alimentar con los 12v de la fuente que tenemos ahora.
->> Valor de salida de 1v a 5v que se puede leer con Arduino Mega
->> Diámetro de la entrada y salida 22mm
->> 	Ref digikey 480-3095-ND
+> Salida analógica no lineal, hay una tabla de equivalencias flujo/tensión.
+> Indicado para aplicaciones médica como respiradores.
+> Tensión de alimentación de 8v a 15v. Se puede alimentar con los 12v de la fuente que tenemos ahora.
+> Valor de salida de 1v a 5v que se puede leer con Arduino Mega
+> Diámetro de la entrada y salida 22mm
+>	Ref digikey 480-3095-ND
 
 
 
