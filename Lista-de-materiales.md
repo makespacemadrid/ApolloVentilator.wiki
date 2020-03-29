@@ -16,18 +16,16 @@
 
 
 
-**2 x Sensor de presión**
+**1 x Sensor de presión**
 
-**Honeywell** **SSCSANN001BGAA5**
+**Honeywell** **HSCMRRD001PDSA5**
 
-> Salida analógica lineal, proporcional a la presión, de 10% a 90% de VCC
-> Presión de trabajo 0-1Bar
-> Tipo: Gauge (calcula la diferencia entre la presión ambiental y la del tubo)
+> Salida digital SPI 
+> Presión de trabajo +- 1 psi
+> Tipo: Diferencial
 > Precisión 0,25%
-> Montaje: Through Hole
-> La conexión con el tubo tiene un saliente para fijarlo
-> Este sensor funciona a 5v con salida analógica, tiene bastante disponibilidad, es fácil de soldar o conectar en cualquier breadboard
-
+> Montaje: SMD
+> Alimentación a 5V
 
 
 **2 x Sensor de flujo de masa**
