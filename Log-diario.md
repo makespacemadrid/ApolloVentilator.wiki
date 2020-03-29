@@ -7,4 +7,4 @@
 
 
 @successbyfailure si lo consigues ¿puedes poner un pequeño vídeo aquí? Se hace así.<br>
-\[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+\[![VideoLog](https://img.youtube.com/vi/rqsuxhqOQIo/0.jpg)](https://www.youtube.com/watch?v=rqsuxhqOQIo)
