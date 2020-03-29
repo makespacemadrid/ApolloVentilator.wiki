@@ -50,12 +50,4 @@ Dos opciones posibles
 * Tensión de alimentación de 8v a 15v. 
 * Valor de salida de 1v a 5v proporcional a la tensión de alimentación.
 * Diámetro de entrada y salida 22mm
-
-
-
-Conexión:
-
-1. NC
-2. V
-3. VCC
-4. Vout
+* Conexión: 1. NC  2. V 3. VCC 4. Vout
