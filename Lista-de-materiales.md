@@ -26,6 +26,7 @@
 * Precisión 0,25%
 * Montaje: SMD
 * Alimentación a 5V
+* Conexiones para tubo de 1,68mm
 
 
 **2 x Sensor de flujo de masa**
