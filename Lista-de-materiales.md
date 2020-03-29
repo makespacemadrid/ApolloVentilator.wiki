@@ -30,7 +30,12 @@
 
 **2 x Sensor de flujo de masa**
 
-Después de dar muchas vueltas creo que lo mejor es quedarnos con uno que recomiendan en el foro de la serie 7000 de Honeywell
+Dos opciones posibles
+
+**SFM3200-AW
+
+>* Salida digital I2C
+>* Alimentación 5V
 
 ​	**Honeywell AWM720P1**
 
