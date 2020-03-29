@@ -239,9 +239,9 @@ Tiempo de respiración = T.inspiración + T. espiración
 
 Es la presión positiva al final de la expiración para asegurar que siempre quede aire dentro del pulmón después de la expiración. 
 
-Rango: 50 a 100 mmHg
+Rango: 
 
->:question: Cómo se controla / mide???
+>:question: ¿Qué valores debe tener el PEEP? Cómo se controla / mide???
 >
 >	- [ ] __TODO__: Responder
 
