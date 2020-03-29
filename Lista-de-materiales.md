@@ -20,12 +20,12 @@
 
 **Honeywell** **HSCMRRD001PDSA5**
 
->*  Salida digital SPI 
->* Presión de trabajo +- 1 psi
->* Tipo: Diferencial
->* Precisión 0,25%
->* Montaje: SMD
->* Alimentación a 5V
+*  Salida digital SPI 
+* Presión de trabajo +- 1 psi
+* Tipo: Diferencial
+* Precisión 0,25%
+* Montaje: SMD
+* Alimentación a 5V
 
 
 **2 x Sensor de flujo de masa**
