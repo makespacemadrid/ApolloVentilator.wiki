@@ -232,7 +232,7 @@ Tiempo de respiración = T.inspiración + T. espiración
 
 Es la presión positiva al final de la expiración para asegurar que siempre quede aire dentro del pulmón después de la expiración. 
 
-Rango: 0 a 18 cmH2O
+Rango: 5 a 20 cmH2O
 
 >:question: ¿Cómo se controla / mide???
 >
