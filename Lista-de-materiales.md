@@ -1,9 +1,9 @@
 - [ ] 1x electroválvula
 
-- [ ] 1x valvula de seguridad
+- [ ] 1x válvula de seguridad
 
 - [ ] 2x Transductor másico de  flujo
-- [ ] 2x Transductor de presion
+- [ ] 2x Transductor de presión
 - [ ] 1x válvula de pinza
 - [ ] 1x Filtro.
 - [ ] Tubos y acoples para los tubos
@@ -56,4 +56,4 @@ Dos opciones posibles
 
 **Tubos y acoples para los tubos**
 * 1x Conexión en T para unir un tubo de 22mm con uno de 1,68mm done va el sensor de presión
-* Tubo de plastico de 1,68mm interior. Debe tener la longitud sufiente para llegar desde el sensor, que está en la placa y el tubo de 22mm pasado el sensor de flujo (1m debería ser suficiente).
+* Tubo de plástico de 1,68mm interior. Debe tener la longitud suficiente para llegar desde el sensor, que está en la placa y el tubo de 22mm pasado el sensor de flujo (1m debería ser suficiente).
