@@ -1,3 +1,20 @@
+# Listado de materiales del que disponemos actualmente.
+Rellenar este apartado.
+
+# Listado de materiales final del sistema.
+Rellenar este apartado.
+
+
+
+
+
+
+
+
+
+*******
+__TODO: A partir de este punto hay que revisar el texto de debajo__
+
 - [ ] 1x electroválvula
 
 - [ ] 1x válvula de seguridad
