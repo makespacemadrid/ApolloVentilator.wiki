@@ -1,8 +1,16 @@
+
+El hardware debe estar disponible (requisito X) y sencillo y rápido de ensamblar (requisito Y). 
+
+
+
 # Listado de materiales del que disponemos actualmente.
 Rellenar este apartado.
 
 # Listado de materiales final del sistema.
 Rellenar este apartado.
+
+- [ ] Caja. Pensar la caja que debe llevar.
+
 
 
 
