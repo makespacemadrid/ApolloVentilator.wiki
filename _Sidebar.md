@@ -1,13 +1,15 @@
-Requisitos del sistema.
+* Requisitos del sistema.
 
-Casos de uso.
+* Casos de uso.
 
-Descripción del sistema.
+***
 
-Hardware eléctrico.
+* Descripción del sistema.
 
-Control
+* Hardware eléctrico.
 
-Diagrama de circuito.
+* Control
 
-Operación
+* Diagrama de circuito.
+
+* Operación
