@@ -337,7 +337,12 @@ Presión del sistema al final de la inspiración. Es la presión que soportan lo
 
 
 <a name="fuentes"></a>
-# Fuentes
+# Referencias
+
+## Textos fundamentales.
+- [Información clínica. E-Vent MIT](https://e-vent.mit.edu/clinical/)
+
+***
 
 - [Modelo 	Jackson Rees - En desuso](https://www.youtube.com/watch?v=3RoxwPFaju8&feature=emb_logo)
 
