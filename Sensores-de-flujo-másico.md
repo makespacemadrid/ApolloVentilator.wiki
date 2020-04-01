@@ -1,6 +1,6 @@
 ## Sensores de grado médico:
-SFM3200-AW
 
+-SFM3200-AW
 Salida digital I2C
 Rango de -100 ~ +250 SLPM
 Bidireccional
@@ -9,8 +9,8 @@ Alimentación 5V
 Diámetro de entrada y salida 22mm
 Indicado para aplicaciones médica como respiradores.
 Hoja de datos
-​Honeywell AWM720P1
 
+-​Honeywell AWM720P1
 Salida analógica.
 Indicado para aplicaciones médica como respiradores.
 Tensión de alimentación de 8v a 15v.
