@@ -18,6 +18,7 @@ I2C 14 bit 0.5 ms
 
 Enlace(Version infantil 33SLM (vale para paciente hasta 80Kg)):
 https://www.mouser.es/ProductDetail/Sensirion/SFM3300-D?qs=sGAEpiMZZMuzbTQtkcZtfFPeNk1uwgypCrxaufO1yg8%3D
+
 Precio: ~ 40€
 
 -​Honeywell AWM720P1
