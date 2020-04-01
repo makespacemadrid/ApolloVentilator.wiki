@@ -88,4 +88,4 @@ Dos opciones posibles
 
 Sensores de flujo. https://foro.coronavirusmakers.org/index.php?p=/discussion/188/debate-sobre-los-sensores-de-flujo-que-pudieran-ser-validos
 
-Electroválbulas https://foro.coronavirusmakers.org/index.php?p=/discussion/comment/1983
+Electroválvulas https://foro.coronavirusmakers.org/index.php?p=/discussion/comment/1983
