@@ -23,13 +23,13 @@ Rellenar este apartado.
 *******
 __TODO: A partir de este punto hay que revisar el texto de debajo__
 
-- [ ] 1x electroválvula
+- [ ] 2x electroválvula
 
 - [ ] 1x válvula de seguridad
 
 - [ ] 2x Transductor másico de  flujo
 - [ ] 2x Transductor de presión
-- [ ] 1x válvula de pinza
+- [ ] 2x válvula de pinza
 - [ ] 1x Filtro.
 - [ ] Tubos y acoples para los tubos
 
