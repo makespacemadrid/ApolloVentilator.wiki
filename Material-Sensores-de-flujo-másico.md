@@ -16,7 +16,7 @@ Precio : ~150€
 Air (non-condensing), N2, O2, other non- aggressive gases
 I2C 14 bit 0.5 ms
 
-Enlace(Version infantil 33SLM (vale para paciente hasta 80Kg)):
+Enlace:
 https://www.mouser.es/ProductDetail/Sensirion/SFM3300-D?qs=sGAEpiMZZMuzbTQtkcZtfFPeNk1uwgypCrxaufO1yg8%3D
 
 Precio: ~ 40€
