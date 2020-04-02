@@ -1,9 +1,19 @@
+(Darle a editar y añadir vuestro resumen del día)
+
+**01-04-2020**
+*Hardware/Compras.
+Gestiones para conseguir caudalímetros y sensores de presión
+* Firmware.
+Pruebas de bucle PID para gestionar las válvulas.
+
+
 **31-03-2020**
 
 * Documentación. 
 Actualizada la wiki. He añadido varias paǵinas nuevas y editado el sidebar con las páginas más relevantes.
 Vamos a hacer una documentación como la de https://e-vent.mit.edu/
 Sobre el tema de requisitos del sistema, he incluido las especificaciones de requisitos de UK y el proyecto Event del MIT.
+
 
 **29-03-2020**
 
