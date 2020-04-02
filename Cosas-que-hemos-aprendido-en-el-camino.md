@@ -10,9 +10,11 @@ Apunta aquí lo que habéis aprendido en el camino....
 
 -A cuidarse a uno mismo para poder seguir dándolo todo.
 
--A ir acompañado para llegar lejos
+-A ir acompañado para llegar lejos.
 
--Cómo funciona un ventilador
+-Los egos destruyen los propósitos (defeat the purpose).
+
+-Cómo funciona un ventilador.
 
 -Todas las posibles unidades de presión y a convertir entre ellas.
 
