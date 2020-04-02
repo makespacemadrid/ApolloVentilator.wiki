@@ -2,6 +2,9 @@
 
 **01-04-2020**
 
+* Repositorio
+Añadida Licencia GPL3
+
 * Hardware/Compras.
 Gestiones para conseguir caudalímetros y sensores de presión
 * Firmware.
