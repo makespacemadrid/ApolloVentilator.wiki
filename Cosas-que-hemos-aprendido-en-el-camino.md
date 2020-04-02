@@ -12,7 +12,7 @@ Apunta aquí lo que habéis aprendido en el camino....
 
 -A ir acompañado para llegar lejos.
 
--Los egos destruyen los propósitos (defeat the purpose).
+-Egos y prisas destruyen los propósitos (defeat the purpose).
 
 -Cómo funciona un ventilador.
 
