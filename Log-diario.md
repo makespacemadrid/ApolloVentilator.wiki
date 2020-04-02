@@ -1,5 +1,19 @@
 (Darle a editar y añadir vuestro resumen del día)
 
+**Reunión 02/04/2020*
+Contactos médicos
+Quién
+- Oscar - Marido de su madre - Accesible, Especialidad?
+- 
+Qué hay que pasarles
+ - Documentos de DUDAS (pendiente de terminar) - https://docs.google.com/document/d/1nfRFYfgiBKaSGKO-Y3W5igNbmBMEbDM7RaoxasZoSUs/edit?usp=sharing
+ - Documentos Requisitos (Pendiente revisión) https://github.com/makespacemadrid/ApolloVentilator/wiki/1.-Requisitos-del-sistema
+ - Casos de uso (sin hacer) - https://github.com/makespacemadrid/ApolloVentilator/wiki/1.4-Casos-de-uso
+ - Alarmas ( sin hacer)
+
+
+
+
 **01-04-2020**
 
 * Repositorio
