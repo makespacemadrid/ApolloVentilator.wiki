@@ -2,12 +2,7 @@
 
 * Especificaciones técnicas y diseño de los prototipos de respiradores
   desarrollados:
-  * __finalidad__.
-  * __configuraciones de uso:__
-  * descripción de los principales __elementos funcionales__ (piezas, componentes y materias
-    primas), __imágenes visuales como diagramas, fotografías y planos__ con la
-    debida explicación, especificaciones funcionales para garantizar el uso
-    seguro, instrucciones de uso y etiquetado.
+  * __finalidad__,  __configuraciones de uso:__, descripción de los principales __elementos funcionales__ (piezas, componentes y materias primas), __imágenes visuales como diagramas, fotografías y planos__ con la debida explicación, especificaciones funcionales para garantizar el uso seguro, instrucciones de uso y etiquetado.
   * Identificación de __equipos ya comercializados similares__ y determinar el
     grado de equivalencia técnica, funcional y clínica.
   * Breve __análisis de riesgos__.
