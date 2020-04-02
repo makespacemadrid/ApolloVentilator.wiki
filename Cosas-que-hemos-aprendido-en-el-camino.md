@@ -14,9 +14,8 @@ Apunta aquí lo que habéis aprendido en el camino....
 
 -Los egos destruyen los propósitos (defeat the purpose).
 
-- Que el ministerio de sanidad llega tarde publicando especificaciones para ventiladores de apoyo en la pandemia del covid19.
-
 -Cómo funciona un ventilador.
 
 -Todas las posibles unidades de presión y a convertir entre ellas.
 
+-Que el ministerio de sanidad llega tarde publicando especificaciones para ventiladores de apoyo en la pandemia del covid19.
