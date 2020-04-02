@@ -1,5 +1,7 @@
 # Documentación técnica AEMPS
 
+[Borrador](https://docs.google.com/document/d/1_IkV69SllqRHDS43ks_LYIQLIoc3YgOqv32-xEE7ETc/edit?usp=drive_web&ouid=106648536607696945931)
+
 * Especificaciones técnicas y diseño de los prototipos de respiradores
   desarrollados:
   * __finalidad__,  __configuraciones de uso:__, descripción de los principales __elementos funcionales__ (piezas, componentes y materias primas), __imágenes visuales como diagramas, fotografías y planos__ con la debida explicación, especificaciones funcionales para garantizar el uso seguro, instrucciones de uso y etiquetado.
@@ -38,6 +40,8 @@ Esta información deberá remitirse a __pscontrol@aemps.es__
 
 
 # INVESTIGACIÓN CLINICA
+
+[Borrador](https://docs.google.com/document/d/1hcVjqVFZOMbsNGxidEZhEn3xRGn84tA3gDtpZGnAUos/)
 
 Una vez se hayan revisado los resultados de los ensayos anteriores, para su
 utilización en humanos se debe solicitar una investigación clínica a la AEMPS.
