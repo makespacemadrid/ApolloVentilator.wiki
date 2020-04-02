@@ -1,7 +1,8 @@
 (Darle a editar y añadir vuestro resumen del día)
 
 **01-04-2020**
-*Hardware/Compras.
+
+* Hardware/Compras.
 Gestiones para conseguir caudalímetros y sensores de presión
 * Firmware.
 Pruebas de bucle PID para gestionar las válvulas.
