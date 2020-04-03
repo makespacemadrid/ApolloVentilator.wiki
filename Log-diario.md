@@ -18,9 +18,10 @@ Roadmap
 
 
 Equipos:
-- PyQtgraph vs QtChart vs Matplotlib con su integración con Qt5. Investigación de actualización de sólo la serie.
-- Hardware, descartada valvula de lavadora 1/2"; Mal caudal, mal tiempo de servicio(se calienta y pierde efectividad).
-- Arduino, refactor-renaming de la clase ventilator. Más pruebas con el PID,las pruebas fallidas se debían a la mala linealidad del control de válvulas por pulso.Falta investigar más o cambiar de actuador(válvula de pinza 3D?)
+* PyQtgraph vs QtChart vs Matplotlib con su integración con Qt5. Investigación de actualización de sólo la serie.
+* Hardware, descartada valvula de lavadora 1/2"; Mal caudal, mal tiempo de servicio(se calienta y pierde efectividad).
+* Arduino, refactor-renaming de la clase ventilator. Más pruebas con el PID,las pruebas fallidas se debían a la mala linealidad del control de válvulas por pulso.Falta investigar más o cambiar de actuador(válvula de pinza 3D?)
+* Repositorio, añadida página frontal con github pages
 
 
 **01-04-2020**
