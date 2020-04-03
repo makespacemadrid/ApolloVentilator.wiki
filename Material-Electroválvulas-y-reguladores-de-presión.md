@@ -5,6 +5,7 @@ Author: Miguel SFX
 
 El sistema require de X electroválbulas, una de entrada y otra de salida.
 
+
 ## Electroválvulas
 
 Lo que hacen es mediante un sistema de apertura eléctrico que puede ser regulable, permitir
