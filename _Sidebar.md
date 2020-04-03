@@ -21,3 +21,5 @@
 ***
 
 * [Glosario médico](https://github.com/makespacemadrid/ApolloVentilator/wiki/Glosario-m%C3%A9dico-y-base-de-conocimiento)
+
+* [Colaboradores](https://github.com/makespacemadrid/ApolloVentilator/wiki/Colaboradores)
