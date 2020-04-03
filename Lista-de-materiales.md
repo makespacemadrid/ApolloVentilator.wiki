@@ -4,7 +4,7 @@ El hardware debe estar disponible (requisito X) y sencillo y rápido de ensambla
 
 # Listado de materiales final del sistema.
 
-- [ ] [Caja](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Caja)
+- [ ] 1x [Caja](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Caja)
 - [ ] 2x [electroválvula](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Electrov%C3%A1lvulas-y-reguladores-de-presi%C3%B3n)
 - [ ] 1x válvula de seguridad
 - [ ] 2x [Sensores de flujo másico](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Sensores-de-flujo-m%C3%A1sico)
