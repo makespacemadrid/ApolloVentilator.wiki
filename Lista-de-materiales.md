@@ -9,7 +9,9 @@ Rellenar este apartado.
 # Listado de materiales final del sistema.
 Rellenar este apartado.
 
-- [ ] Caja. Pensar la caja que debe llevar.
+- [ ] [Caja](https://www.francobordo.com/search.php?description=1&auto=1&buscar=Kybin+Maletin+Estanco+MAX235+H105). Pensar la caja que debe llevar.  
+
+
 
 
 
