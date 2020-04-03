@@ -1,9 +1,4 @@
 
-El hardware debe estar disponible (requisito X) y sencillo y rápido de ensamblar (requisito Y). 
-
-
-# Listado de materiales final del sistema.
-
 - [ ] 1x [Caja](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Caja)
 - [ ] 2x [electroválvula](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Electrov%C3%A1lvulas-y-reguladores-de-presi%C3%B3n)
 - [ ] 1x válvula de seguridad
