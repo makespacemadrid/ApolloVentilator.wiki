@@ -96,7 +96,7 @@ industria alimenticia, que en este aspecto podrían ser una opción, al menos en
 - Estanqueidad:
 Se requiere un IP60, que es bastante común en muchos modelos.
 
-> Estamos en búsqueda de electroválbulas que puedan cumplir estas especificaciones.
+> Estamos en búsqueda de electroválvulas que puedan cumplir estas especificaciones.
 >
 > Otro requisito es que haya disponibilidad de materiales.
 
