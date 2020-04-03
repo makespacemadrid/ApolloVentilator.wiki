@@ -1,4 +1,4 @@
-
+# Descripción genérica
 - [ ] 1x [Caja](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Caja)
 - [ ] 2x [electroválvula](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Electrov%C3%A1lvulas-y-reguladores-de-presi%C3%B3n)
 - [ ] 1x válvula de seguridad
@@ -9,4 +9,6 @@
 - [ ] Tubos y acoples para los tubos
 - [ ] 1x Conexión en T para unir un tubo de 22mm con uno de 1,68mm done va el sensor de presión
 - [ ] 1x Tubo 1metro de plástico de 1,68mm interior.
+
+# Descripción concreta
 
