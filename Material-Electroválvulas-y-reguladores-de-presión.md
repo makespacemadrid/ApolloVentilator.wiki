@@ -100,7 +100,7 @@ Se requiere un IP60, que es bastante común en muchos modelos.
 >
 > Otro requisito es que haya disponibilidad de materiales.
 
-listado de electroválvulas de grado médico:
+Listado de electroválvulas de grado médico:
 -
 https://www.festo.com/media/pim/966/D15000100144966.PDF
 
