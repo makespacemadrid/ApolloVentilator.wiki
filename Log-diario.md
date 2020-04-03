@@ -6,7 +6,7 @@ Quién
 - Oscar - Marido de su madre - Accesible, Especialidad?
 - Javi - Javi de la paz ha 
 - Pepe - Respiradores4all, les he escrito estoy pendiente de respuesta.
-- Maes - Contacto con neumóloga, redactadas preguntas formato sencillo del documento. PyQtgraph vs QtChart vs Matplotlib con su integración con Qt5. Investigación de actualizacion de sólo la serie. 
+- Maes - Contacto con neumóloga, redactadas preguntas formato sencillo del documento. 
 
 Qué hay que pasarles
  -  Documento de dudas (En revisión - equipo) - https://docs.google.com/document/d/1nfRFYfgiBKaSGKO-Y3W5igNbmBMEbDM7RaoxasZoSUs/edit?usp=sharing
@@ -15,6 +15,10 @@ Qué hay que pasarles
 
 Roadmap
 - Funcionamiento modo presión
+
+
+**02-04-2020**
+- PyQtgraph vs QtChart vs Matplotlib con su integración con Qt5. Investigación de actualizacion de sólo la serie.
 
 
 **01-04-2020**
