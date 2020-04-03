@@ -4,11 +4,11 @@ El hardware debe estar disponible (requisito X) y sencillo y rápido de ensambla
 
 # Listado de materiales final del sistema.
 
-- [ ] Caja [Proveedor 1](https://www.francobordo.com/search.php?description=1&auto=1&buscar=Kybin+Maletin+Estanco+MAX235+H105)  [Proveedor 2](http://acrcases.com/es/).
-- [ ] 2x electroválvula
+- [ ] [Caja](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Caja)
+- [ ] 2x [electroválvula](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Electrov%C3%A1lvulas-y-reguladores-de-presi%C3%B3n)
 - [ ] 1x válvula de seguridad
-- [ ] 2x Transductor másico de  flujo
-- [ ] 2x Transductor de presión
+- [ ] 2x [Sensores de flujo másico](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Sensores-de-flujo-m%C3%A1sico)
+- [ ] 2x [Transductor de presión](https://github.com/makespacemadrid/ApolloVentilator/wiki/Material-Sensores-de-presi%C3%B3n)
 - [ ] 2x válvula de pinza
 - [ ] 1x Filtro.
 - [ ] Tubos y acoples para los tubos
