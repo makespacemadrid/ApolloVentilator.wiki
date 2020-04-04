@@ -1,5 +1,10 @@
 (Darle a editar y añadir vuestro resumen del día)
 
+**04-04-2020**
+* Búsqueda de ayuda - Intento de contacto con proyectos similares para pedir referencias de válvulas y proveedores con stock
+
+
+
 **03-04-2020**
 * Documentación 
 * Simplificado el menú lateral de la wiki.
@@ -16,7 +21,7 @@
 
 * Reunión Contactos médicos
 Quién
-- Oscar - Marido de su madre - Accesible, Especialidad?
+- Oscar - 
 - Javi - Javi de la paz ha 
 - Pepe - Respiradores4all, les he escrito estoy pendiente de respuesta.
 - Maes - Neumóloga, redactadas preguntas formato sencillo del documento. 
