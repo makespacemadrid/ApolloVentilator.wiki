@@ -4,7 +4,7 @@
 
 3. [Descripción del equipo](https://github.com/makespacemadrid/ApolloVentilator/wiki/2.-Capacidades-del-equipo)
 
-4. [Manual de funcionamiento]()
+4. [Manual de uso]()
 
 5. [Pruebas](https://github.com/makespacemadrid/ApolloVentilator/wiki/3.-Pruebas)
 
