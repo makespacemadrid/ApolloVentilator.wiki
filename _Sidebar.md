@@ -1,4 +1,4 @@
-1. [Introducción](https://github.com/makespacemadrid/ApolloVentilator/wiki/Instroducci%C3%B3n)
+1. [Introducción](https://github.com/makespacemadrid/ApolloVentilator/wiki/Introducci%C3%B3n)
 
 2. [Especificaciones](https://github.com/makespacemadrid/ApolloVentilator/wiki/2-Especificaciones)
 
