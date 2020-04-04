@@ -2,7 +2,7 @@
 
 2. [Capacidades del equipo]()
 
-3. [Descripción del equipo](https://github.com/makespacemadrid/ApolloVentilator/wiki/2.-Descripci%C3%B3n-del-sistema)
+3. [Descripción del equipo](https://github.com/makespacemadrid/ApolloVentilator/wiki/2.-Capacidades-del-equipo)
 
 4. [Manual de funcionamiento]()
 
