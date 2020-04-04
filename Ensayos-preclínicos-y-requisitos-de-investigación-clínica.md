@@ -2,6 +2,8 @@
 
 [Borrador](https://docs.google.com/document/d/1_IkV69SllqRHDS43ks_LYIQLIoc3YgOqv32-xEE7ETc/edit?usp=drive_web&ouid=106648536607696945931)
 
+[Ejemplo Documentación técnica REESISTENCIA](https://gitlab.com/reesistencia/reespirator-doc/-/blob/master/Documentacion%20Reespirator23.pdf)
+
 * Especificaciones técnicas y diseño de los prototipos de respiradores
   desarrollados:
   * __finalidad__,  __configuraciones de uso:__, descripción de los principales __elementos funcionales__ (piezas, componentes y materias primas), __imágenes visuales como diagramas, fotografías y planos__ con la debida explicación, especificaciones funcionales para garantizar el uso seguro, instrucciones de uso y etiquetado.
