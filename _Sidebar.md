@@ -2,7 +2,7 @@
 
 2. [Especificaciones](https://github.com/makespacemadrid/ApolloVentilator/wiki/2-Especificaciones)
 
-3. [Descripción del equipo](https://github.com/makespacemadrid/ApolloVentilator/wiki/3-Descripci%C3%B3n-del-equipo)
+3. [Descripción del dispositivo](https://github.com/makespacemadrid/ApolloVentilator/wiki/3-Descripci%C3%B3n-del-equipo)
 
 4. [Manual de uso](https://github.com/makespacemadrid/ApolloVentilator/wiki/4-Manual-de-uso)
 
