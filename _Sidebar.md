@@ -9,4 +9,4 @@
 5. [Pruebas](https://github.com/makespacemadrid/ApolloVentilator/wiki/5-Pruebas)
 
 
-6. [Glosario médico](https://github.com/makespacemadrid/ApolloVentilator/wiki/Glosario-m%C3%A9dico-y-base-de-conocimiento)
+6. [Glosario médico](https://github.com/makespacemadrid/ApolloVentilator/wiki/Glosario-m%C3%A9dico-y-referencias)
