@@ -11,6 +11,10 @@
 - [ ] 1x Tubo 1metro de plástico de 1,68mm interior.
 
 # Prototipo 1.0
+- [ ] 1x Arduino mega 2560.
+- [ ] 1x Shield ramps 1.4.
+- [ ] 3x Encoder rotatorio.
+- [ ] 1x LCD i2c.
 
 # Prototipo 2.0
 
