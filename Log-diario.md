@@ -5,6 +5,11 @@
 * Mejorado el [listado de materiales](https://github.com/makespacemadrid/ApolloVentilator/wiki/Lista-de-materiales) y añadida la [issue](https://github.com/makespacemadrid/ApolloVentilator/issues/52) para completar el listado y hacer el BOM detallado.
 * Actualizadas las páginas de materiales específicas y añadida la página para la caja y el [issue](https://github.com/makespacemadrid/ApolloVentilator/issues/61) para elegirla y comprarla.
 
+*Conseguidos sensores de presión y caudalimetros en Mouser.
+
+*Pruebas con las servo-válvulas de MUR
+
+
 **02-04-2020**
 
 * Reunión Contactos médicos
