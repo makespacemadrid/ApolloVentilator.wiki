@@ -1,6 +1,6 @@
 1. [Introducción]()
 
-2. [Capacidades del equipo]()
+2. [Especificaciones](https://github.com/makespacemadrid/ApolloVentilator/wiki/2.-Especificaciones)
 
 3. [Descripción del equipo](https://github.com/makespacemadrid/ApolloVentilator/wiki/2.-Capacidades-del-equipo)
 
