@@ -1,5 +1,5 @@
-### [Magnitudes físicas y equivalencias](#mag)
-### [Variables de respiradores](#var)
+# [Magnitudes físicas y equivalencias](#mag)
+## [Variables de respiradores](#var)
 1.  [Frecuencia respiratoria (FR)](#var1)
 2. [Peso ideal (Pi)](#var2)
 3. [Volumen corriente o tidal (VC o Vt)](#var3)
@@ -16,18 +16,18 @@
 
 #### TODO Conceptos pendientes de desarrollo
 
-**Mediciones**
+## Mediciones
 
 14. [De volumen máx. (en caso de control por presión)](#var14)
 15. [De presión máx. (en caso de control por volumen)](#var15)
 16. [Concentración de O2 inspirado](#var16)
 17. [Concentración de CO2 espirado](#var17)
-18. [Volumen de entrada y salida (caso de fugas)](#var18)
+18. [Volumen de entrada y salida (en caso de fugas)](#var18)
 19. [Pico de presión](#var19)
 20. [Presión meseta / plató](#var20)
-21. [PEEP (durante tiempo de pausa entre espiración y siguiente inspiración)](#var21)
+21. [PEEP (durante el tiempo de pausa entre espiración y la siguiente inspiración)](#var21)
 
-**Alertas**
+## Alertas
 
 22. [Por subida / bajada de presión (alarma parametrizada)](#var22)
 23. [Por subida / bajada de volumen (alarma parametrizada)](#var23)
@@ -36,16 +36,16 @@
 26. [Por concentración excesiva de O2](#var26)
 27. [Por concentración excesiva de CO2](#var27)
 
-**Peligros / Alarmas críticas**
+## Peligros / Alarmas críticas
 
 28. [Liberación de CO2](#var28)
 29. [Subida de presión](#var29)
-30. [Bajada de presió](#var30)
+30. [Bajada de presión](#var30)
 31. [Flujo irregular (botella de oxígeno)](#var31)
 32. [Distensión abdominal en ventilación no invasiva (no aplica a intubaciones y traqueotomías](#var32)
 
-#### [ Referencias](#fuentes)
-#### [ Hilos del foro relacionados](#foro)
+### [ Referencias](#fuentes)
+### [ Hilos del foro relacionados](#foro)
 
 
 
@@ -56,8 +56,8 @@
 
 Equivalencias de magnitudes físicas para cálculos
 
+
 ![](/home/adminmp/.config/Typora/typora-user-images/image-20200328125642655.png)
-De la documentación se desprenden recomendaciones para presión en distintas unidades. Pongo las relaciones para poder realizar las conversiones
 
 Columna de Agua:
 
@@ -90,7 +90,9 @@ Observaciones:
 
 Peligro 
 
-¿Cómo se controla / mide?  Por selección manual en la máquina
+¿Cómo se controla / mide?  
+
+Por selección manual en la máquina
 <a name="var2"></a>
 #### 2. Peso ideal (Pi) [kg]
 
@@ -106,8 +108,6 @@ Se puede obtener de las tablas para el cálculo del IMC conociendo la altura y s
 
 ![image-20200328125814561](/home/adminmp/.config/Typora/typora-user-images/image-20200328125814561.png)
 
-
-<a name="var3"></a>
 #### 3. Volumen corriente o tidal (VC o Vt) [ml] 
 
 El **volumen corriente** o **tidal** (Vt) es el volumen de aire que circula entre una inspiración y espiración normal sin realizar un esfuerzo adicional. Es decir el volumen que entra al pulmón en cada respiración completa.
@@ -381,15 +381,14 @@ Presión del sistema al final de la inspiración. Es la presión que soportan lo
 - Sobre el Coronavirus y sus consecuencias (SRAS)
 (https://www.cdc.gov/sars/about/fs-sars-sp.html)
 
-<a name="foro"></a>
-### FORO
+### Foro coronavirus makers:
 
-#### Enlaces del médico que lo desarrolla - Pancho Cañizo
+#### Enlaces relacionados con el desarrollo del médico Pancho Cañizo:
 
-1. [Perfil 	de Pancho](https://foro.coronavirusmakers.org/index.php?p=/profile/Pancho_Cañizo)
-2. [PROYECTO 	PARA EL DESARROLLO DE UN RESPIRADOR ÚTIL EN LA CRISIS DEL 	CORONAVIRUS](https://foro.coronavirusmakers.org/index.php?p=/discussion/145/esquemas-iniciales-para-el-desarrollo-de-un-prototipo#latest)
-3. [ESPECIFICACIONES 	CLÍNICAS DE UN RESPIRADOR ÚTIL EN ESTA CRISIS](https://foro.coronavirusmakers.org/index.php?p=/discussion/44/especificaciones-clinicas-de-un-respirador-util-en-esta-crisis#latest)
+1. [Perfil de Pancho](https://foro.coronavirusmakers.org/index.php?p=/profile/Pancho_Cañizo)
+2. [PROYECTO PARA EL DESARROLLO DE UN RESPIRADOR ÚTIL EN LA CRISIS DEL 	CORONAVIRUS](https://foro.coronavirusmakers.org/index.php?p=/discussion/145/esquemas-iniciales-para-el-desarrollo-de-un-prototipo#latest)
+3. [ESPECIFICACIONES CLÍNICAS DE UN RESPIRADOR ÚTIL EN ESTA CRISIS](https://foro.coronavirusmakers.org/index.php?p=/discussion/44/especificaciones-clinicas-de-un-respirador-util-en-esta-crisis#latest)
 
-**Enlaces al hilo de makespace madrid**
+#### Enlaces al hilo de Makespace Madrid
 
-- [APOLLO 	VENTILATOR PROJECT](https://foro.coronavirusmakers.org/index.php?p=/discussion/241/apollo-ventilator-project#latest)
+- [APOLLO VENTILATOR PROJECT](https://foro.coronavirusmakers.org/index.php?p=/discussion/241/apollo-ventilator-project#latest)
