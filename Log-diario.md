@@ -1,7 +1,13 @@
 (Darle a editar y añadir vuestro resumen del día)
+
+**03-04-2020**
+* Simplificado el menú lateral de la wiki.
+* Mejorado el [listado de materiales](https://github.com/makespacemadrid/ApolloVentilator/wiki/Lista-de-materiales) y añadida la [issue](https://github.com/makespacemadrid/ApolloVentilator/issues/52) para completar el listado y hacer el BOM detallado.
+* Actualizadas las páginas de materiales específicas y añadida la página para la caja y el [issue](https://github.com/makespacemadrid/ApolloVentilator/issues/61) para elegirla y comprarla.
+
 **02-04-2020**
-*Reunión
-Contactos médicos
+
+* Reunión Contactos médicos
 Quién
 - Oscar - Marido de su madre - Accesible, Especialidad?
 - Javi - Javi de la paz ha 
