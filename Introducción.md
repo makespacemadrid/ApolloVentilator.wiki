@@ -19,21 +19,29 @@ Apollo Ventilator surge como una iniciativa voluntaria y espontánea de una comu
 
 # **RESPUESTA / PROPUESTA DE MAKESPACE MADRID**
 
-**Apolo Ventilator**
-
 **Diseño del Apolo Ventilator**
 
 Es un equipo sencillo que permite trabajar tanto en modo persión constante "PC" como volumen constate "VC"
 
-Su diseño contempla 3 partes diferenciadas
+Rangos de operación de las variables implicadas en los modos de control:
 
-1. Electrónica de control de bajo coste 
-2. Elementos de neumática industrial (Electroválvulas, sensórica y manometros)
-3. Estructura portante del equipo 
+- Ajuste de Volumen corriente (Vc) de 100 a 1500 ml
+- Ajuste de frecuencia respiratoria (FR) de 10 a 30 ciclos
+- Ajustes de la relación inspiratoria (I:E)- 1:1, 1:2, 1:3
+- Ajuste del tiempo de pausa dentro de la relación inspiratoria
+- Ajuste del pico de presión inspiratoria (PIP) de 0 a 100 cmH2O
+- Ajuste de la presión positiva al finl de la espiración (PEEP) entre 0 a 40 cmH2O 
 
-Las partes 1 y 3 están orientadas a reducir el coste y los tiempos de fabricación y ensamblaje.  (**FALTA ESTIMACIÓN DE TIEMPOS**).
+Su diseño físico contempla 3 partes diferenciadas
 
-La parte 2 utiliza elementos industriales para asegurar la fiabilidad del equipo debido al elevado número de ciclos de uso al que se verá sometido en las circunstancias actuales.
+1. Estructura portante del equipo 
+2. Electrónica de control de bajo coste 
+3. Elementos de neumática industrial (Electroválvulas, sensórica y manometros)
 
-## **Descripción de las funciones del equipo.**
+Las partes 1 y están orientadas a la disponibiliad de materiales, reducir el coste y los tiempos de fabricación.  
+
+(**FALTA ESTIMACIÓN DE TIEMPOS**).
+
+La parte 3 utiliza elementos industriales para asegurar la fiabilidad del equipo frente al elevado número de ciclos de uso al que se verá sometido en las circunstancias actuales.
+
 
