@@ -21,22 +21,19 @@ Apollo Ventilator surge como una iniciativa voluntaria y espontánea de una comu
 
 **Apolo Ventilator**
 
+**Diseño del Apolo Ventilator**
 
 Es un equipo sencillo que permite trabajar tanto en modo persión constante "PC" como volumen constate "VC"
 
-Los parámetros se introducen manualmente a través de un panel táctil.
+Su diseño contempla 3 partes diferenciadas
 
-Diseño
-- Según perfil paciente
-**FALTA**
-- Según perfil médico
-**FALTA**
-- Según necesidades actuales
+1. Electrónica de control de bajo coste 
+2. Elementos de neumática industrial (Electroválvulas, sensórica y manometros)
+3. Estructura portante del equipo 
 
-El Apolo Ventilator está diseñado ser fabricado en su mayor parte con materiales de bajo coste y gran disponibilidad en un corto espacio de tiempo (**ESTIMACIÓN DE TIEMPOS**).
+Las partes 1 y 3 están orientadas a reducir el coste y los tiempos de fabricación y ensamblaje.  (**FALTA ESTIMACIÓN DE TIEMPOS**).
 
+La parte 2 utiliza elementos industriales para asegurar la fiabilidad del equipo debido al elevado número de ciclos de uso al que se verá sometido en las circunstancias actuales.
 
-Los únicos materiales de corte industrial son las electroválvulas, sensores y manómetros. Esto es así para garantizar la fiabilidad del sistema en cuanto a número de ciclos de uso. 
-
-
+## **Descripción de las funciones del equipo.**
 
