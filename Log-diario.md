@@ -2,6 +2,7 @@
 
 **04-04-2020**
 * Búsqueda de ayuda - Intento de contacto con proyectos similares para pedir referencias de válvulas y proveedores con stock
+* Múltiples gráficas con PyQt5 y pygraph. Pendiente de probar. 
 
 
 
