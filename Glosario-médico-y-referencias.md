@@ -43,7 +43,7 @@
 30. [Bajada de presión](#var30)
 31. [Flujo irregular (botella de oxígeno)](#var31)
 32. [Distensión abdominal en ventilación no invasiva (no aplica a intubaciones y traqueotomías](#var32)
-
+### [Proyectos similares (electroválvulas)](#proyectos-sim)
 ### [ Referencias](#fuentes)
 ### [ Hilos del foro relacionados](#foro)
 
@@ -334,7 +334,9 @@ Presión del sistema al final de la inspiración. Es la presión que soportan lo
 
 
 
-
+<a name="proyectos-sim"></a>
+# Proyectos similares (electroválvulas)
+[Mechanical Ventilator Milano (MVM)](https://www.medrxiv.org/content/10.1101/2020.03.24.20042234v1.full.pdf)
 
 <a name="fuentes"></a>
 # Referencias
