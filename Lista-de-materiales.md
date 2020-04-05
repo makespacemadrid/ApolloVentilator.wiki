@@ -14,7 +14,7 @@
 - [ ] 1x Arduino mega 2560.
 - [ ] 1x Shield ramps 1.4.
 - [ ] 3x Encoder rotatorio.
-- [ ] 1x LCD i2c.
+- [ ] 1x LCD 20x4 i2c.
 
 # Prototipo 2.0
 
