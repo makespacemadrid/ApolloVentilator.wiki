@@ -20,3 +20,23 @@ Apollo Ventilator surge como una iniciativa voluntaria y espontánea de una comu
 # **RESPUESTA / PROPUESTA DE MAKESPACE MADRID**
 
 **Apolo Ventilator**
+
+
+Es un equipo sencillo que permite trabajar tanto en modo persión constante "PC" como volumen constate "VC"
+
+Los parámetros se introducen manualmente a través de un panel táctil.
+
+Diseño
+- Según perfil paciente
+**FALTA**
+- Según perfil médico
+**FALTA**
+- Según necesidades actuales
+
+El Apolo Ventilator está diseñado ser fabricado en su mayor parte con materiales de bajo coste y gran disponibilidad en un corto espacio de tiempo (**ESTIMACIÓN DE TIEMPOS**).
+
+
+Los únicos materiales de corte industrial son las electroválvulas, sensores y manómetros. Esto es así para garantizar la fiabilidad del sistema en cuanto a número de ciclos de uso. 
+
+
+
