@@ -1,5 +1,12 @@
 (Darle a editar y añadir vuestro resumen del día)
 
+**05-04-2020**
+* Añadir socketio para lectura de graficas con pygraph y qt. Parece que se pierden datos, proximos pasos, añadir la logica de alertas, notificaciones y restruturar el codigo. 
+* Grafana e influxdb para métricas. (falta detalle)
+* Debug de ciclos PID. (falta detalle)
+
+
+
 **04-04-2020**
 * Búsqueda de ayuda - Intento de contacto con proyectos similares para pedir referencias de válvulas y proveedores con stock
 * Múltiples gráficas con PyQt5 y pygraph. Pendiente de probar. 
