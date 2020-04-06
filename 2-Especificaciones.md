@@ -1,3 +1,1 @@
-TODO.
-
-Enlazar a requisitos y casos de uso
+## [Requisitos del sistema](https://github.com/makespacemadrid/ApolloVentilator/wiki/1.-Requisitos-del-sistema)
