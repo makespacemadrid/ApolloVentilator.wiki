@@ -77,4 +77,4 @@ Sobre el tema de requisitos del sistema, he incluido las especificaciones de req
 * Se quieren hacer pruebas de conjunto del prototipo. Hay espectativas de lograr que el prototipo pueda ponerse a funcionar (ciclos inspiración / expiración) y muestre los datos en el display y en el visor de python.
 
 
-\[![VideoLog](https://img.youtube.com/vi/rqsuxhqOQIo/0.jpg)](https://www.youtube.com/watch?v=rqsuxhqOQIo)
+[![VideoLog](https://img.youtube.com/vi/rqsuxhqOQIo/0.jpg)](https://www.youtube.com/watch?v=rqsuxhqOQIo)
