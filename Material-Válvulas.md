@@ -1,6 +1,14 @@
 <!--
-Author: Miguel SFX
+Author: Miguel SFX / Gabriel 
 -->
+# Válvulas.
+
+Reguladores de buceo.
+
+[Regulador buceo segunda etapa](https://www.cascoantiguo.com/es/reguladores-buceo/REGULADORES-SEGUNDA%20ETAPA?q=REGULADORES-SEGUNDA+ETAPA)
+
+
+
 # Electroválvulas y reguladores de presión
 
 El sistema require de X electroválbulas, una de entrada y otra de salida.
