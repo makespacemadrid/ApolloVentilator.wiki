@@ -7,7 +7,7 @@ Reguladores de buceo.
 
 [Regulador buceo segunda etapa](https://www.cascoantiguo.com/es/reguladores-buceo/REGULADORES-SEGUNDA%20ETAPA?q=REGULADORES-SEGUNDA+ETAPA)
 
-[https://www.cascoantiguo.com/es/buceo/reguladores-buceo/2-etapa-r195-nitrox-scubapro](más reguladores)
+[Más reguladores](https://www.cascoantiguo.com/es/buceo/reguladores-buceo/2-etapa-r195-nitrox-scubapro)
 
 
 # Electroválvulas y reguladores de presión
