@@ -1,4 +1,4 @@
-ApolloVentillator es un proyecto colaborativo para la construcción de equipos de respiración asistida libres que surge a raíz de la crisis del COVID-19. Su misión es apoyar a los equipos sanitarios, aportando respiradores en momentos de escasez de estos dispositivos.
+ApolloVentillator es un proyecto colaborativo para la construcción de [equipos de respiración asistida libres (open source)](https://en.wikipedia.org/wiki/Open-source_ventilator) que surge a raíz de la crisis del COVID-19. Su misión es apoyar a los equipos sanitarios, aportando respiradores en momentos de escasez de estos dispositivos.
 
 Los objetivos de este proyecto son:
 
