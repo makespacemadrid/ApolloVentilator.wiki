@@ -7,7 +7,7 @@ Listado de proyectos hardware con licencias libres.
 
 [OpenQPCR](https://www.chaibio.com/openqpcr)
 
-[Opentrons](https://opentrons.com/) [Twitter](https://twitter.com/opentrons)
+[Opentrons](https://opentrons.com/) / [Github](https://github.com/Opentrons) / [Twitter](https://twitter.com/opentrons)
 
 ### Máscarillas
 
