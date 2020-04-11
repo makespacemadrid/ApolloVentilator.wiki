@@ -7,4 +7,10 @@ Listado de proyectos hardware con licencias libres.
 
 [OpenQPCR](https://www.chaibio.com/openqpcr)
 
-[Opentrons](https://opentrons.com/)
+[Opentrons](https://opentrons.com/) [Twitter](https://twitter.com/opentrons)
+
+
+
+Listado
+
+https://opensource.com/article/20/3/open-hardware-covid19
