@@ -5,4 +5,6 @@ Listado de proyectos hardware con licencias libres.
 
 ### Testing
 
-https://www.chaibio.com/openqpcr
+[OpenQPCR](https://www.chaibio.com/openqpcr)
+
+[Opentrons](https://opentrons.com/)
