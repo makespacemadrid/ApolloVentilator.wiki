@@ -9,6 +9,15 @@ Listado de proyectos hardware con licencias libres.
 
 [Opentrons](https://opentrons.com/) [Twitter](https://twitter.com/opentrons)
 
+### Máscarillas
+
+### Pantallas de protección
+
+
+
+### Otras
+
+https://glia.org/
 
 
 Listado
