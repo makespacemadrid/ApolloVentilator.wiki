@@ -11,7 +11,7 @@ Diametro interior del tubo debe ser mayor o igual que 18mm.
 | Parker | 1,58 / 3,18 /?? - ?€/m - 19,05 / 25,4/ ?? - ?€/m | 916757300 Torrejon de Ardoz, 28850 | 
 | Technoproducts | 2mm / 3 mm - ?? - ??, 20 mm / 27 mm  / ?? - ??€/m | 93 338 39 22 horario 8 a 17h |
 | Manuplas  | [Catálogo](http://manuplas.com/) | |
-| Ceplasa | [Catálogo](https://www.ceplasa.com/) | |
+| Ceplasa | [Web](https://www.ceplasa.com/materiales/tuberias-flexibles/tuberia-silicona-20mm-x-25mm/) y [Catálogo](https://www.ceplasa.com/) | |
 
 
 
