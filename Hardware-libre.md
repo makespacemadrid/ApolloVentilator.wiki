@@ -9,6 +9,10 @@ Listado de proyectos hardware con licencias libres.
 [OpenVenti](https://openventi.org/en/)
 
 
+### Interoperabilidad
+
+[Open Ice](https://www.openice.info/)
+
 ### Testing
 
 [OpenQPCR](https://www.chaibio.com/openqpcr)
