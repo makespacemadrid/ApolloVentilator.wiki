@@ -1,6 +1,6 @@
 # Esquema básico
 
-![](https://github.com/makespacemadrid/ApolloVentilator/raw/master/esquemaBasico.png)
+![](https://raw.githubusercontent.com/makespacemadrid/ApolloVentilator/master/media/esquemaBasico.png)
 
 El sistema planteado se basa en la [propuesta de Pancho Pizarro](https://foro.coronavirusmakers.org/index.php?p=/discussion/145/esquemas-iniciales-para-el-desarrollo-de-un-prototipo#latest), cuyo diseño resulta de la combinación de los dos siguientes:
 
