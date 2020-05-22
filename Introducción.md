@@ -1,6 +1,6 @@
 # **CONTEXTO:**
 
-En 2020 la crisis iniciada en China por el coronavirus SARS-COV-2 (COVID-19 en adelante) ha alcanzado el nivel de pandemia
+En 2020 la crisis iniciada en China por el coronavirus SARS-COV-2 (COVID-19 en adelante) ha alcanzado el nivel de pandemia.
 
 Las cifras son escalofriantes superando a nivel mundial el millón de infectados y más de 60.000 muertos por coronavirus.
 
@@ -21,24 +21,24 @@ Apollo Ventilator surge como una iniciativa voluntaria y espontánea de una comu
 
 **Diseño del Apolo Ventilator**
 
-Es un equipo sencillo que permite trabajar tanto en modo persión constante "PC" como volumen constate "VC"
+Es un equipo sencillo que permite trabajar tanto en modo presión constante "PC", como volumen constate "VC".
 
 Rangos de operación de las variables implicadas en los modos de control:
 
-- Ajuste de Volumen corriente (Vc) de 100 a 1500 ml
-- Ajuste de frecuencia respiratoria (FR) de 10 a 30 ciclos
-- Ajustes de la relación inspiratoria (I:E)- 1:1, 1:2, 1:3
-- Ajuste del tiempo de pausa dentro de la relación inspiratoria
-- Ajuste del pico de presión inspiratoria (PIP) de 0 a 100 cmH2O
-- Ajuste de la presión positiva al finl de la espiración (PEEP) entre 0 a 40 cmH2O 
+- Ajuste de Volumen corriente (Vc) de 100 a 1500 ml.
+- Ajuste de frecuencia respiratoria (FR) de 10 a 30 ciclos.
+- Ajustes de la relación inspiratoria (I:E)- 1:1, 1:2, 1:3.
+- Ajuste del tiempo de pausa dentro de la relación inspiratoria.
+- Ajuste del pico de presión inspiratoria (PIP) de 0 a 100 cmH2O.
+- Ajuste de la presión positiva al final de la espiración (PEEP) entre 0 a 40 cmH2O.
 
-Su diseño físico contempla 3 partes diferenciadas
+Su diseño físico contempla 3 partes diferenciadas:
 
-1. Estructura portante del equipo 
-2. Electrónica de control de bajo coste 
-3. Elementos de neumática industrial (Electroválvulas, sensórica y manometros)
+1. Estructura portante del equipo.
+2. Electrónica de control de bajo coste. 
+3. Elementos de neumática industrial (electroválvulas, sensórica y manómetros).
 
-Las partes 1 y están orientadas a la disponibiliad de materiales, reducir el coste y los tiempos de fabricación.  
+Las partes 1 y 2 están orientadas a la disponibilidad de materiales, reducir el coste y los tiempos de fabricación.  
 
 (**FALTA ESTIMACIÓN DE TIEMPOS**).
 
