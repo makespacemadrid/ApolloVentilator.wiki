@@ -1,9 +1,8 @@
-Hay que crear una página sobre las pruebas en pulmón artificial y en modelo animal.
+## Referencias:
 
-Referencia 
 https://e-vent.mit.edu/testing-results/
 
-Pruebas en modelo animal.
+## Pruebas en modelo animal:
 
 https://e-vent.mit.edu/testing-results/study-1-march-20th-2020/
 
