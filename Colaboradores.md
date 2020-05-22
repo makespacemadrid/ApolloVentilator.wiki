@@ -1,5 +1,5 @@
-Alhambra Bits <a href="https://alhambrabits.com/" target="_blank">https://alhambrabits.com/</a> <a href="https://twitter.com/Alhambra_bits" target="_blank">@Alhambra_bits</a>
+Alhambra Bits  [https://alhambrabits.com](https://alhambrabits.com/)  [@Alhambra_bits](https://twitter.com/Alhambra_bits)  
 
-Mauser España
+Mouser España [https://www.mouser.es/](https://www.mouser.es/)
 
-[Nippon Gas](https://nippongases.com/es)
+Nippon Gas [https://nippongases.com/es](https://nippongases.com/es)
